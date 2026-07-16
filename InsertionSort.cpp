@@ -62,6 +62,7 @@ void insertionSort() // membuat prosedur insertionsort
     }
 }
 
+
 void output() // prosedur output
 {
     cout << endl;
