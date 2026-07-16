@@ -23,7 +23,7 @@ void input() // membuat prosedur input
         }
     }
 
-    
+
     cout << endl;
     cout << "=====================" << endl; // membuat tampilan susunan data element array
     cout << "Masukkan Element Array" << endl;
@@ -35,6 +35,7 @@ void input() // membuat prosedur input
         cin >> arr[i];                                  // menyimpan nilai data n ke arr index ke - i
     }
 }
+
 
 void insertionSort() // membuat prosedur insertionsort
 {
