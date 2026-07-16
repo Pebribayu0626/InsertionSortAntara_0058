@@ -23,6 +23,7 @@ void input() // membuat prosedur input
         }
     }
 
+    
     cout << endl;
     cout << "=====================" << endl; // membuat tampilan susunan data element array
     cout << "Masukkan Element Array" << endl;
