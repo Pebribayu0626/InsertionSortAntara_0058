@@ -76,6 +76,7 @@ void output() // prosedur output
     }
 }
 
+
 int main()
 {
     input();         // memanggil prosedur input()
